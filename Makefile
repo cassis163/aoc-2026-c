@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -Wall -Wextra
+CFLAGS = -Wall -Wextra -lm
 BIN = bin
 
 EXERCISES = $(patsubst src/%/main.c,$(BIN)/%,$(wildcard src/*/main.c))
